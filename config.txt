@@ -1,0 +1,2 @@
+net.taha.dao.DAOImpl
+net.taha.metier.MetierImpl
